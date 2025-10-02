@@ -1,0 +1,25 @@
+Question and Answer Pairs for RAG Testing
+
+Q: What is a vector database?
+A: A vector database is a specialized database designed to store and query high-dimensional vectors efficiently. It enables semantic search and similarity matching by storing data as numerical vectors in high-dimensional space, allowing for fast retrieval of similar items based on vector similarity rather than exact matches.
+
+Q: How does Weaviate work?
+A: Weaviate is an open-source vector database that stores data objects and their vector embeddings. It uses GraphQL for querying and supports multiple machine learning models for vectorization. Weaviate can perform semantic search, allowing you to find similar content based on meaning rather than exact text matches.
+
+Q: What is RAG in AI?
+A: RAG (Retrieval-Augmented Generation) is a technique that combines information retrieval with text generation. It retrieves relevant documents from a knowledge base and uses them as context to generate more accurate and informed responses. This approach helps AI systems provide more factual and up-to-date information.
+
+Q: What are the benefits of using vector databases?
+A: Vector databases offer several benefits including semantic search capabilities, efficient similarity matching, support for high-dimensional data, real-time updates, and scalability. They are particularly useful for AI applications, recommendation systems, and content discovery platforms.
+
+Q: How do you choose an embedding model?
+A: Choosing an embedding model depends on your specific use case, data type, and requirements. Consider factors like model size, performance, domain specificity, language support, and computational requirements. Popular choices include Cursor's embedding models, sentence-transformers, and domain-specific models.
+
+Q: What is semantic search?
+A: Semantic search is a search technique that understands the meaning and context of queries rather than just matching keywords. It uses vector embeddings to find content that is semantically similar to the search query, even if the exact words don't match.
+
+Q: How do you optimize vector database performance?
+A: Vector database performance can be optimized by choosing appropriate indexing algorithms (like HNSW or IVF), optimizing vector dimensions, implementing proper data partitioning, using efficient distance metrics, and monitoring query performance. Regular maintenance and tuning are also important.
+
+Q: What are the common use cases for vector databases?
+A: Common use cases include semantic search applications, recommendation systems, question-answering systems, RAG implementations, content discovery, image and video search, fraud detection, and anomaly detection. They are particularly valuable for AI and machine learning applications.

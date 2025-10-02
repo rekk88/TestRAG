@@ -1,0 +1,67 @@
+[
+  {
+    "id": "prod_001",
+    "name": "Wireless Bluetooth Headphones",
+    "description": "High-quality wireless headphones with noise cancellation and 30-hour battery life. Perfect for music lovers and professionals who need clear audio quality.",
+    "category": "Electronics",
+    "price": 199.99,
+    "brand": "AudioTech",
+    "features": ["Noise Cancellation", "Wireless", "30h Battery", "Quick Charge"],
+    "rating": 4.5,
+    "reviews_count": 1250,
+    "in_stock": true,
+    "tags": ["audio", "wireless", "bluetooth", "headphones", "noise-cancellation"]
+  },
+  {
+    "id": "prod_002", 
+    "name": "Smart Fitness Watch",
+    "description": "Advanced fitness tracking watch with heart rate monitoring, GPS, and water resistance. Tracks sleep, workouts, and provides health insights.",
+    "category": "Wearables",
+    "price": 299.99,
+    "brand": "FitTech",
+    "features": ["Heart Rate Monitor", "GPS", "Water Resistant", "Sleep Tracking", "Workout Modes"],
+    "rating": 4.3,
+    "reviews_count": 890,
+    "in_stock": true,
+    "tags": ["fitness", "watch", "health", "tracking", "smartwatch"]
+  },
+  {
+    "id": "prod_003",
+    "name": "Ergonomic Office Chair",
+    "description": "Premium ergonomic office chair with lumbar support, adjustable height, and breathable mesh back. Designed for all-day comfort during work.",
+    "category": "Furniture",
+    "price": 449.99,
+    "brand": "ComfortPro",
+    "features": ["Lumbar Support", "Adjustable Height", "Mesh Back", "Armrests", "Swivel Base"],
+    "rating": 4.7,
+    "reviews_count": 567,
+    "in_stock": false,
+    "tags": ["office", "chair", "ergonomic", "comfort", "work"]
+  },
+  {
+    "id": "prod_004",
+    "name": "Portable Laptop Stand",
+    "description": "Lightweight aluminum laptop stand with adjustable height and angle. Improves posture and provides better viewing angles for laptops.",
+    "category": "Accessories",
+    "price": 79.99,
+    "brand": "DeskMate",
+    "features": ["Adjustable Height", "Aluminum Construction", "Portable", "Non-slip Base"],
+    "rating": 4.2,
+    "reviews_count": 234,
+    "in_stock": true,
+    "tags": ["laptop", "stand", "portable", "aluminum", "adjustable"]
+  },
+  {
+    "id": "prod_005",
+    "name": "Mechanical Gaming Keyboard",
+    "description": "RGB backlit mechanical keyboard with tactile switches, programmable keys, and anti-ghosting technology. Perfect for gaming and typing.",
+    "category": "Gaming",
+    "price": 159.99,
+    "brand": "GameTech",
+    "features": ["RGB Backlight", "Mechanical Switches", "Programmable Keys", "Anti-ghosting", "USB-C"],
+    "rating": 4.6,
+    "reviews_count": 1120,
+    "in_stock": true,
+    "tags": ["keyboard", "gaming", "mechanical", "rgb", "programmable"]
+  }
+]

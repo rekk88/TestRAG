@@ -1,0 +1,23 @@
+Weaviate Vector Database Guide
+
+Weaviate is an open-source vector database that enables you to store data objects and vector embeddings from machine learning models. It scales seamlessly into billions of data objects.
+
+Key Features:
+- Vector Search: Perform semantic search using vector embeddings
+- GraphQL API: Query your data using GraphQL
+- Multiple ML Models: Support for various embedding models
+- Real-time: Update and search data in real-time
+- Scalable: Handle billions of objects
+
+Use Cases:
+- Semantic search applications
+- Question-answering systems
+- Recommendation engines
+- RAG (Retrieval-Augmented Generation) systems
+- Content discovery platforms
+
+Getting Started:
+1. Install Weaviate using Docker
+2. Create a schema for your data
+3. Add data objects with vector embeddings
+4. Query using GraphQL or REST API
